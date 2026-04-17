@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "role": "Product Engineer",
+    "greeting": "Hi, I'm",
+    "name": "3bd_nr",
+    "headline": "I build robust systems & polished experiences",
+    "description": "I craft high-performance cross-platform applications with an obsessive focus on product design. Creator of Juzdanak and Takhmeen.",
+    "explore": "Explore Work",
+    "contact": "Get in touch",
+    "mockup_title": "Juzdanak",
+    "mockup_subtitle": "Financial App Engine"
+  },
+  "minigame": {
+    "title": "Takhmeen Mini",
+    "description": "I left a secret number between 1 and 1000. Can you find it?",
+    "attempts": "Attempts",
+    "best": "Best",
+    "awaiting": "Awaiting your first guess...",
+    "invalid": "Please enter a valid number (1-1000).",
+    "win_part1": "Incredible! Found in ",
+    "win_part2": " attempts!",
+    "low": "Too Low! Try higher.",
+    "high": "Too High! Try lower.",
+    "guess": "Guess",
+    "play_again": "Play Again"
+  },
+  "juzdanak": {
+    "feat1_title": "Debt & Account Management",
+    "feat1_desc": "Track exactly who owes you and who you owe across multiple currencies with an intuitive interface.",
+    "feat2_title": "Smart Hub & Splitting",
+    "feat2_desc": "Easily split shared expenses and bills within groups, perfectly organized and offline-first.",
+    "feat3_title": "Business & Workers",
+    "feat3_desc": "Log working hours, track daily wages, manage project milestones, and record partial payments.",
+    "feat4_title": "Professional PDF Reports",
+    "feat4_desc": "Generate pixel-perfect PDF financial statements natively supporting Arabic text reshaping.",
+    "mockup_balance": "Total Balance",
+    "mockup_income": "Total Income",
+    "mockup_recent": "Recent Transactions",
+    "mockup_expense": "Food & Dining",
+    "badge_title": "Smart Hub",
+    "badge_desc": "Offline First",
+    "tagline": "Flagship Product",
+    "title": "Juzdanak",
+    "desc": "Juzdanak is far more than a basic expense tracker. It’s a comprehensive financial hub meticulously built with Flutter. It seamlessly manages personal accounts, business projects, employee wages, and group bill splitting, all wrapped in a premium dark mode UI.",
+    "cta": "See how it works"
+  },
+  "built_juz": {
+    "title1": "How I built",
+    "title2": "Juzdanak",
+    "title3": "",
+    "p1": "When I started Juzdanak, the goal was simple: create a complete business and expense tracker that doesn't feel like a boring spreadsheet. I wanted a tool that felt alive, utilizing modern UI trends like glassmorphism and deep dark modes, without sacrificing performance.",
+    "p2": "I chose <strong class=\"text-white\">Flutter</strong> because it gave me pixel-perfect control over the UI across iOS and Android. A major challenge was architecting the <strong class=\"text-primary\">\"Smart Hub\"</strong> — a central feature that instantly tracks group expenses and shared bills while maintaining a secure local-first approach to guarantee user privacy.",
+    "p3": "I spent weeks optimizing the PDF generation engine to handle complex Arabic reshaping, ensuring that mixed-language financial reports render flawlessly. I also completely refactored the design system to eliminate hardcoded values, making the entire app theme-aware and effortlessly smooth.",
+    "quote": "Juzdanak taught me that a great app isn't just about the complex code you write, but the friction you remove from the user's life."
+  },
+  "takhmeen": {
+    "status": "Coming Soon",
+    "title": "Takhmeen",
+    "subtitle": "Multiplayer PvP",
+    "desc": "Takhmeen isn't just a guessing game. It's a highly competitive turn-based multiplayer experience built with extreme focus on latency, synchronization, and security. Guess the opponent's secret character before they guess yours!",
+    "feat1_title": "Supabase Realtime",
+    "feat1_desc": "Low-latency socket connections keeping state synchronized across global players during live 1v1 showdowns.",
+    "feat2_title": "RLS Anti-Cheat System",
+    "feat2_desc": "Strict Row-Level Security policies on the database to ensure state authoritative validation and prevent manipulation.",
+    "feat3_title": "Bot System & Leaderboards",
+    "feat3_desc": "Global EL0 ranking system and intelligent fallback bots to ensure you never wait too long for a match.",
+    "you": "You",
+    "opponent": "Opponent",
+    "mock_question": "Does your character wear glasses?",
+    "ask_btn": "Ask Question ✨",
+    "guess_btn": "Guess! 🎯"
+  },
+  "contact": {
+    "title": "Let's build something",
+    "title_italic": "together.",
+    "desc": "Whether you need a full-scale mobile app, a snappy Next.js dashboard, or a complex system integration, I am ready to turn logic into a premium product.",
+    "insta": "Contact on Instagram",
+    "download": "Download Juzdanak App",
+    "rights": "All rights reserved."
+  },
+  "nextbuild": {
+    "title1": "What I'm",
+    "title2": "Building Next",
+    "desc": "My journey doesn't stop at Juzdanak or Takhmeen. I am actively researching AI agent integration within Flutter and Next.js applications, aiming to build tools that don't just react to user actions, but anticipate them."
+  },
+  "journey": {
+    "tagline": "My Journey",
+    "title": "Evolving from a coder",
+    "title_sub": "to a product creator.",
+    "desc": "I believe that great apps aren't just well-coded; they are well-designed, intuitive, and solve real problems. My focus over the years has shifted towards marrying complex logic with beautiful, simple UI.",
+    "m1_title": "Mobile First Focus",
+    "m1_desc": "Started by mastering Flutter to create seamless, native-feeling experiences across iOS and Android.",
+    "m2_title": "Full-Stack Capabilities",
+    "m2_desc": "Expanded into scalable backends using Supabase, Firebase, and Next.js for end-to-end product delivery.",
+    "m3_title": "Product Engineering",
+    "m3_desc": "Transitioned from writing code to building entire products. Engineering Juzdanak and Takhmeen from scratch."
+  },
+  "landing": {
+    "hero_title": "Take control of your money, simply.",
+    "hero_subtitle": "Juzdanak helps you track expenses, manage debts, and organize your financial life — all in one place.",
+    "download_app": "Download App",
+    "watch_demo": "Watch Demo",
+    "problem_title": "Managing money is messy and stressful.",
+    "solution_title": "Juzdanak makes it simple and clear.",
+    "feat_expense": "Smart Expense Tracking",
+    "feat_split": "Split Bills Easily",
+    "feat_reports": "Reports & Insights",
+    "feat_privacy": "Privacy First",
+    "why_flutter": "Built with Flutter",
+    "why_ui": "Clean UI",
+    "why_offline": "Offline-first",
+    "why_real": "Real-life usage",
+    "cta_title": "Start managing your money today.",
+    "download_now": "Download Now"
+  }
+}

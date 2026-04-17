@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "projects": "Projeler",
+    "experience": "Deneyim",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "role": "Ürün Mühendisi",
+    "greeting": "Merhaba, Ben",
+    "name": "3bd_nr",
+    "headline": "Güçlü sistemler ve pürüzsüz deneyimler",
+    "description": "Ürün tasarımına takıntılı bir odaklanma ile yüksek performanslı, çapraz platform uygulamalar hazırlıyorum. Juzdanak ve Takhmeen'in yaratıcısı.",
+    "explore": "İşleri İncele",
+    "contact": "İletişime Geç",
+    "mockup_title": "Juzdanak",
+    "mockup_subtitle": "Finansal Uygulama"
+  },
+  "minigame": {
+    "title": "Takhmeen Mini",
+    "description": "1 ile 1000 arasında gizli bir sayı tuttum. Bulabilir misin?",
+    "attempts": "Denemeler",
+    "best": "En İyi",
+    "awaiting": "İlk tahminin bekleniyor...",
+    "invalid": "Lütfen geçerli bir sayı girin (1-1000).",
+    "win_part1": "İnanılmaz! ",
+    "win_part2": " denemede buldun!",
+    "low": "Çok Düşük! Daha yüksek dene.",
+    "high": "Çok Yüksek! Daha düşük dene.",
+    "guess": "Tahmin Et",
+    "play_again": "Tekrar Oyna"
+  },
+  "juzdanak": {
+    "feat1_title": "Borç ve Hesap Yönetimi",
+    "feat1_desc": "Birden fazla para biriminde size kimin borcu olduğunu ve kime borcunuz olduğunu sezgisel bir arayüzle takip edin.",
+    "feat2_title": "Akıllı Merkez Pano",
+    "feat2_desc": "Ortak harcamaları ve faturaları gruplar içinde kolayca paylaştırın, %100 gizlilik için çevrimdışı öncelikli.",
+    "feat3_title": "İş ve Çalışan Takibi",
+    "feat3_desc": "Çalışma saatlerini kaydedin, günlük yevmiyeleri takip edin, projeleri yönetin ve kısmi ödemeleri arşivleyin.",
+    "feat4_title": "Profesyonel PDF Raporları",
+    "feat4_desc": "Arapça ve karışık dil metin yapılandırmasını destekleyen kusursuz PDF finansal durum raporları oluşturun.",
+    "mockup_balance": "Toplam Bakiye",
+    "mockup_income": "Toplam Gelir",
+    "mockup_recent": "Son İşlemler",
+    "mockup_expense": "Yemek & Restoran",
+    "badge_title": "Akıllı Merkez",
+    "badge_desc": "Çevrimdışı Çalışır",
+    "tagline": "Gözde Proje",
+    "title": "Juzdanak",
+    "desc": "Juzdanak basit bir harcama takip uygulamasından çok daha fazlasıdır. Flutter ile baştan sona inşa edilmiş kapsamlı bir finansal yönetim sistemidir. Premium karanlık mod arayüzü ile borç yönetimini, öğrenci projelerini, çalışan yevmiyelerini ve ortak fatura paylaşımını sorunsuz bir şekilde yönetir.",
+    "cta": "Nasıl çalıştığını gör"
+  },
+  "built_juz": {
+    "title1": "Nasıl inşa ettim:",
+    "title2": "Juzdanak",
+    "title3": "",
+    "p1": "Juzdanak'a başladığımda hedefim basitti: sıkıcı bir tablo gibi hissettirmeyen eksiksiz bir iş ve harcama takip uygulaması yaratmak. Performanstan ödün vermeden, modern karanlık mod trendlerini ve cam tasarımını (Glassmorphism) kullanan canlı bir araç istedim.",
+    "p2": "<strong class=\"text-white\">Flutter</strong>'ı seçtim çünkü bana hem iOS hem de Android'de çok yüksek bir piksel kontrolü sağladı. En büyük zorluk, kullanıcı gizliliğini %100 garanti etmek için oluşturduğum yerel öncelikli <strong class=\"text-primary\">\"Akıllı Merkez Pano\"</strong> sistemini (Smart Hub) geliştirmekti.",
+    "p3": "Karmaşık Arapça metinleri ve desteklenen diğer dilleri sorunsuz bir şekilde PDF'e dönüştürebilmek için motoru optimize etmeye haftalar harcadım. Ayrıca uygulamanın her türlü renk temasına kolayca uyum sağlaması için tasarım sistemini tamamen yeniden yazdım.",
+    "quote": "Juzdanak bana harika bir uygulamanın sadece karmaşık bir koddan ibaret olmadığını, kullanıcının hayatından çıkardığınız zorluklarla ilgili olduğunu öğretti."
+  },
+  "takhmeen": {
+    "status": "Yakında",
+    "title": "Takhmeen",
+    "subtitle": "Çok Oyunculu PvP",
+    "desc": "Takhmeen sıradan bir tahmin oyunu değildir. Gecikme süresi, senkronizasyon ve güvenliğe aşırı odaklanılarak oluşturulmuş rekabetçi, sıra tabanlı, çok oyunculu bir deneyimdir. O sizin karakterinizi bulmadan önce siz onun karakterini tahmin edin!",
+    "feat1_title": "Supabase Gerçek Zamanlı Eğlence",
+    "feat1_desc": "1'e 1 canlı maçlarda olayları dünya çapındaki oyuncular arasında senkronize tutan düşük gecikmeli soket bağlantıları.",
+    "feat2_title": "Anti-Hile RLS Sistemi",
+    "feat2_desc": "Verileri korumak ve hileyi önlemek için veritabanı düzeyindeki sıkı Satır Düzeyi Güvenlik (RLS) politikaları.",
+    "feat3_title": "Bot Sistemi",
+    "feat3_desc": "Akıllı bir EL0 sıralama sistemi ve maç bulamadığınızda oynamaya devam edebilmeniz için akıllı yedek botlar.",
+    "you": "Sen",
+    "opponent": "Rakip",
+    "mock_question": "Karakterin gözlük takıyor mu?",
+    "ask_btn": "Soru Sor ✨",
+    "guess_btn": "Tahmin Et! 🎯"
+  },
+  "contact": {
+    "title": "Birlikte bir şeyler",
+    "title_italic": "inşa edelim.",
+    "desc": "Tam ölçekli bir mobil uygulamaya, hızlı bir Next.js panosuna veya karmaşık bir sistem entegrasyonuna ihtiyacınız olsun, mantığı birinci sınıf bir ürüne dönüştürmeye hazırım.",
+    "insta": "Instagram'dan Ulaşın",
+    "download": "Juzdanak Uygulamasını İndir",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "nextbuild": {
+    "title1": "Sırada Ne",
+    "title2": "Geliştiriyorum?",
+    "desc": "Yolculuğum Juzdanak veya Takhmeen'de bitmiyor. Yalnızca kullanıcı eylemlerine tepki veren değil, aynı zamanda onları tahmin eden araçlar oluşturmayı hedefleyerek Flutter ve Next.js uygulamalarında yapay zeka aracı entegrasyonunu aktif olarak araştırıyorum."
+  },
+  "journey": {
+    "tagline": "Benim Yolculuğum",
+    "title": "Sadece bir kodlayıcıdan",
+    "title_sub": "bir ürün yaratıcısına evrim.",
+    "desc": "Harika uygulamaların sadece iyi kodlanmadıklarına; iyi tasarlandıklarına, sezgisel olduklarına ve gerçek sorunları çözdüklerine inanıyorum. Yıllar içindeki odak noktam, karmaşık mantığı güzel ve basit bir arayüzle birleştirmeye kaydı.",
+    "m1_title": "Mobil Öncelikli Odak",
+    "m1_desc": "iOS ve Android'de sorunsuz, yerel hissettiren deneyimler oluşturmak için Flutter'da ustalaşarak başladım.",
+    "m2_title": "Tam Yığın (Full-Stack) Yetenekleri",
+    "m2_desc": "Uçtan uca ürün teslimi için Supabase, Firebase ve Next.js kullanarak ölçeklenebilir arka uçlara (backend) yayıldım.",
+    "m3_title": "Ürün Mühendisliği",
+    "m3_desc": "Bağımsız kod satırları yazmaktan entegre ürünler oluşturmaya geçiş yaptım. Juzdanak ve Takhmeen'i sıfırdan son uygulamaya kadar mühendislikten geçirdim."
+  },
+  "landing": {
+    "hero_title": "Paranızı basitçe kontrol edin.",
+    "hero_subtitle": "Juzdanak harcamaları takip etmenize, borçları yönetmenize ve finansal hayatınızı tek bir yerden düzenlemenize yardımcı olur.",
+    "download_app": "Uygulamayı İndir",
+    "watch_demo": "Demoyu İzle",
+    "problem_title": "Para yönetimi karmaşık ve streslidir.",
+    "solution_title": "Juzdanak bunu basit ve net hale getirir.",
+    "feat_expense": "Akıllı Harcama Takibi",
+    "feat_split": "Faturaları Kolayca Böl",
+    "feat_reports": "Raporlar ve Analizler",
+    "feat_privacy": "Önce Gizlilik",
+    "why_flutter": "Flutter ile İnşa Edildi",
+    "why_ui": "Temiz Arayüz",
+    "why_offline": "Önce Çevrimdışı",
+    "why_real": "Gerçek Hayat Kullanımı",
+    "cta_title": "Paranızı yönetmeye bugün başlayın.",
+    "download_now": "Şimdi İndir"
+  }
+}
